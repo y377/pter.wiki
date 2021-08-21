@@ -1,1 +1,4 @@
-Welcome to the pter wiki!
+# 欢迎来到 pter 维基！
+* pt是什么？
+* 推荐的下载软件？
+* 如何玩出花样？
